@@ -1,0 +1,614 @@
+{
+ "p01": {
+  "w": 2400,
+  "h": 1599,
+  "widths": [
+   800,
+   1600,
+   2400
+  ],
+  "alt": "Ceremony aisle beneath moss-draped live oaks at Sydonie Mansion",
+  "src": "raw/site23.jpg"
+ },
+ "p02": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Front steps and facade of Sydonie Mansion in Mount Dora",
+  "src": "raw/g01.jpg"
+ },
+ "p04": {
+  "w": 1920,
+  "h": 1064,
+  "widths": [
+   800,
+   1600,
+   1920
+  ],
+  "alt": "Aerial view of the Sydonie Mansion estate and its red tile roofs",
+  "src": "raw/site06.jpg"
+ },
+ "p05": {
+  "w": 2000,
+  "h": 1500,
+  "widths": [
+   800,
+   1600,
+   2000
+  ],
+  "alt": "Evening reception under string lights on the Sydonie lawn",
+  "src": "raw/g09.jpg"
+ },
+ "p06": {
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   800,
+   1600,
+   1920
+  ],
+  "alt": "Ceremony aisle under the oaks overlooking Lake Minore",
+  "src": "raw/ww19.jpg"
+ },
+ "p09": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   800,
+   1600,
+   2400
+  ],
+  "alt": "Couple seated beneath the arched loggia at Sydonie Mansion",
+  "src": "raw/site14.jpg"
+ },
+ "p10": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   800,
+   1600,
+   2400
+  ],
+  "alt": "Couple in the garden below the ivy-covered mansion",
+  "src": "raw/site18.jpg"
+ },
+ "p13": {
+  "w": 2400,
+  "h": 1920,
+  "widths": [
+   800,
+   1600,
+   2400
+  ],
+  "alt": "Guests gathered for a ceremony beneath the live oaks",
+  "src": "raw/site32.jpg"
+ },
+ "p30": {
+  "w": 2000,
+  "h": 1500,
+  "widths": [
+   800,
+   1600,
+   2000
+  ],
+  "alt": "Sydonie Mansion facade and front terrace",
+  "src": "raw/g44.jpg"
+ },
+ "g01": {
+  "w": 2000,
+  "h": 1500,
+  "widths": [
+   800,
+   1600,
+   2000
+  ],
+  "alt": "The courtyard fountain framed by the mansion's wings",
+  "src": "raw/g04.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.55
+   ]
+  ]
+ },
+ "g02": {
+  "w": 1440,
+  "h": 1080,
+  "widths": [
+   800,
+   1440
+  ],
+  "alt": "White ceremony chairs beneath a sprawling live oak",
+  "src": "raw/g03.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.6
+   ]
+  ]
+ },
+ "g03": {
+  "w": 2000,
+  "h": 1500,
+  "widths": [
+   800,
+   1600,
+   2000
+  ],
+  "alt": "Reception tables set on the covered porch",
+  "src": "raw/g08.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.6
+   ]
+  ]
+ },
+ "g04": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "The courtyard at dusk with fire bowls glowing",
+  "src": "raw/ww22.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "g05": {
+  "w": 2000,
+  "h": 1500,
+  "widths": [
+   800,
+   1600,
+   2000
+  ],
+  "alt": "Reception tables along the lawn under bistro lights",
+  "src": "raw/g07.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.6
+   ]
+  ]
+ },
+ "g06": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Newlyweds share a kiss at the end of the aisle",
+  "src": "raw/g11.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.45
+   ]
+  ]
+ },
+ "g07": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Candlelit reception tables at night",
+  "src": "raw/ww13.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.55
+   ]
+  ]
+ },
+ "g08": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Sweetheart table beneath a floral arch",
+  "src": "raw/ww14.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "g09": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Sweetheart table with pink florals in front of the mansion",
+  "src": "raw/ww11.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "g10": {
+  "w": 1440,
+  "h": 1080,
+  "widths": [
+   800,
+   1440
+  ],
+  "alt": "Wedding party gathered on the west lawn",
+  "src": "raw/site01.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "g11": {
+  "w": 1440,
+  "h": 1080,
+  "widths": [
+   800,
+   1440
+  ],
+  "alt": "Couple beneath the porte-cochere",
+  "src": "raw/site03.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "g12": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Guests dancing at the reception",
+  "src": "raw/g16.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "g13": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Table dressed in white blossoms under the oaks",
+  "src": "raw/site13.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.45
+   ]
+  ]
+ },
+ "g14": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Couple beneath the garden arbor",
+  "src": "raw/site17.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "g15": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Couple in the courtyard by the fountain",
+  "src": "raw/g12.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "g16": {
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   800,
+   1600,
+   1920
+  ],
+  "alt": "Restored sitting room with carved fireplace and wingback chairs",
+  "src": "raw/site37.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.55
+   ]
+  ]
+ },
+ "g17": {
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   800,
+   1600,
+   1920
+  ],
+  "alt": "Historic parlor with antique rug and long-case clock",
+  "src": "raw/site38.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.55
+   ]
+  ]
+ },
+ "g18": {
+  "w": 1500,
+  "h": 1124,
+  "widths": [
+   800,
+   1500
+  ],
+  "alt": "Garden path leading through a vine-covered pergola",
+  "src": "raw/g45.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.6
+   ]
+  ]
+ },
+ "g19": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Couple embracing in the flower garden",
+  "src": "raw/site21.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.55
+   ]
+  ]
+ },
+ "g20": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Bride on the steps of the mansion",
+  "src": "raw/ww05.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "g21": {
+  "w": 2048,
+  "h": 1536,
+  "widths": [
+   800,
+   1600,
+   2048
+  ],
+  "alt": "Ceremony arch dressed in white flowers under the oaks",
+  "src": "raw/site25.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "g22": {
+  "w": 1440,
+  "h": 1080,
+  "widths": [
+   800,
+   1440
+  ],
+  "alt": "Bride in the Princess Room",
+  "src": "raw/site02.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.45
+   ]
+  ]
+ },
+ "g23": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Guests seated for a lakeside ceremony",
+  "src": "raw/g20.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "g24": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   800,
+   1600
+  ],
+  "alt": "Couple in front of the mansion's ivy-covered wall",
+  "src": "raw/ww07.jpg",
+  "crop": [
+   1.333,
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "a1": {
+  "w": 800,
+  "h": 1000,
+  "widths": [
+   800
+  ],
+  "alt": "Ceremony seating beneath the old live oaks",
+  "src": "raw/g03.jpg",
+  "crop": [
+   0.8,
+   [
+    0.45,
+    0.55
+   ]
+  ]
+ },
+ "a2": {
+  "w": 1200,
+  "h": 1500,
+  "widths": [
+   800,
+   1200
+  ],
+  "alt": "Courtyard fountain where cocktail hour gathers",
+  "src": "raw/g04.jpg",
+  "crop": [
+   0.8,
+   [
+    0.5,
+    0.6
+   ]
+  ]
+ },
+ "a3": {
+  "w": 1200,
+  "h": 1500,
+  "widths": [
+   800,
+   1200
+  ],
+  "alt": "Reception set on the grand porch",
+  "src": "raw/g08.jpg",
+  "crop": [
+   0.8,
+   [
+    0.45,
+    0.6
+   ]
+  ]
+ },
+ "a4": {
+  "w": 1024,
+  "h": 1280,
+  "widths": [
+   800,
+   1024
+  ],
+  "alt": "Front lawn aisle toward Lake Minore",
+  "src": "raw/ww19.jpg",
+  "crop": [
+   0.8,
+   [
+    0.5,
+    0.6
+   ]
+  ]
+ },
+ "a5": {
+  "w": 1200,
+  "h": 1500,
+  "widths": [
+   800,
+   1200
+  ],
+  "alt": "String lights over the evening celebration",
+  "src": "raw/g09.jpg",
+  "crop": [
+   0.8,
+   [
+    0.6,
+    0.6
+   ]
+  ]
+ },
+ "o1": {
+  "w": 708,
+  "h": 885,
+  "widths": [
+   800
+  ],
+  "alt": "Clark and Amy Frogley, owners of Sydonie Mansion",
+  "src": "raw/site11.jpg",
+  "crop": [
+   0.8,
+   [
+    0.5,
+    0.4
+   ]
+  ]
+ }
+}

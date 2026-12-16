@@ -1,0 +1,27 @@
+# Sydonie Mansion
+> Built in 1883 and remodeled by famed architect Grosvenor Atterbury, Sydonie is a fairytale setting of century-old oaks, a secret-garden courtyard and serene lakeside views.
+
+- Phone: (321) 236-1534
+- Location: 5538 Sydonie Dr, Mt Dora, FL
+- Hours: Not listed
+- Google profile: https://www.google.com/maps?cid=1643669022399828503
+- Google rating: 4.7 from 301 reviews
+
+## Services
+- Weddings: Ceremony beneath the oaks, cocktail hour in the courtyard and a seated reception on the grand porch.
+- Elopements: An intimate ceremony for two or a few, wrapped in Old Florida charm.
+- Rehearsal Dinners: Gather your people the night before in a setting that sets the tone.
+- Bridal Showers: Celebrate among the flowers of the courtyard and the gardens.
+- Engagement Parties: Toast the news on the porch with the lake beyond the lawn.
+- Historic Tours: A 75-minute guided walk through the restored 42-room mansion.
+
+## Pages
+- https://rgwebd.github.io/sydoniemansion2/
+- https://rgwebd.github.io/sydoniemansion2/estate.html
+- https://rgwebd.github.io/sydoniemansion2/weddings.html
+- https://rgwebd.github.io/sydoniemansion2/tours.html
+- https://rgwebd.github.io/sydoniemansion2/about.html
+- https://rgwebd.github.io/sydoniemansion2/gallery.html
+- https://rgwebd.github.io/sydoniemansion2/reviews.html
+- https://rgwebd.github.io/sydoniemansion2/faq.html
+- https://rgwebd.github.io/sydoniemansion2/contact.html
