@@ -276,3 +276,10 @@ h3{font-size:1.55rem}
  .sm-band{height:52vh}.sm-laurel{width:110px;height:110px}.sm-laurels b{top:56px;font-size:1.7rem}
  .hero h1{font-size:clamp(2.6rem,11vw,4rem)}.sm-form2{grid-template-columns:1fr}.wordmark{font-size:1.4rem}.wordmark i{font-size:1.2rem}}
 @media (prefers-reduced-motion:reduce){.sm-arch-img{transition:none}.sm-arch-key{animation:none}}
+
+/* round 2 fixes */
+.hero h1{max-width:none;font-size:clamp(2.8rem,6.2vw,6rem)}
+.sm-door-art{inset:7vh auto;width:min(30vw,340px);height:86vh}
+.intro-a .sm-door-art{right:0}.intro-b .sm-door-art{left:0}
+@media (max-width:820px){.nav-cta .sm-call{display:none}.nav-cta .sm-book .lbl{display:inline}.nav-cta .sm-book{padding:.55em .9em;font-size:.82rem}.sm-door-art{width:40vw;height:70vh;top:15vh}}
+

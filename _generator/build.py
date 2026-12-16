@@ -27,7 +27,7 @@ def _header(cur):
     return f'''<header class="nav{" is-inner" if cur!="index.html" else ""}"><div class="nav-in">
 <a class="brand" href="index.html" aria-label="{E(SHORT)} home">{logo()}</a>
 <nav class="links" aria-label="Main">{links}</nav>
-<div class="nav-cta">{btn(PHONE, TEL, "phone", "btn btn-sm btn-ghost sm-call")}{btn("Book a Tour", "contact.html#tour", None, "btn btn-sm")}</div>
+<div class="nav-cta">{btn(PHONE, TEL, "phone", "btn btn-sm btn-ghost sm-call")}{btn("Book a Tour", "contact.html#tour", None, "btn btn-sm sm-book")}</div>
 <button class="burger" aria-expanded="false" aria-controls="mnav" aria-label="Menu">{ic("menu")}</button></div>
 <div id="mnav" class="mnav" hidden><nav aria-label="Mobile">{links}</nav>{btn("Book a Tour", "contact.html#tour", "arrow")}{btn("Call "+PHONE, TEL, "phone", "btn btn-ghost")}</div></header>'''
 kit.header = _header
